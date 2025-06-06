@@ -1,1 +1,0 @@
-![Logo]("C:\Users\bm4360087\Desktop\PDF Reader\pdf-analisador\logo.png.png")
